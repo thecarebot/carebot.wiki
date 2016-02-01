@@ -1,10 +1,10 @@
-| ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulting  	|Informed  	|
+| ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulted  	|Informed  	|
 |---	|---	|---	|---	|---	|---	|
 |UX Design   	| Livia  	| Brian  	| Matt  	| -  	| -  	|
 |Metrics Design   	|   	|   	|   	|   	|   	|
 |Newsroom Adoption   	|   	|   	|   	|   	|   	|
 |Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
-|DevOps   	|   	|   	|   	|   	|   	|
+|DevOps   	| Matt  	| Brian  	| -  	| Brian  	| Livia  	|
 |Data Collection   	|   	|   	|   	|   	|   	|
 |Back-end Dev   	| Matt  	| Brian  	| -  	| -  	| David  	| Livia
 |Front-End Dev   	| Matt  	| Brian  	| Livia  	| -   	| -  	|
