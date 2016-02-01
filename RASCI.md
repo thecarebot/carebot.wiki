@@ -1,3 +1,5 @@
+Responsibility assignment matrix for the Carebot prototype project. [Definitions](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix#RASCI).
+
 | ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulted  	|Informed  	|
 |---	|---	|---	|---	|---	|---	|
 |UX Design   	| Livia  	| Brian  	| Matt  	| -  	| -  	|
