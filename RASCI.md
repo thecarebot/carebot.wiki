@@ -47,7 +47,7 @@ Devops
 * servers
 * security
 
-Newsroom implementation
+Newsroom adoption
 * work with teams to adopt carebot
 * assess usage impact
 * establish relationship with team
