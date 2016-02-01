@@ -9,9 +9,9 @@
 |Back-end Development   	|   	|   	|   	|   	|   	|
 |Front-End Development   	|   	|   	|   	|   	|   	|
 |Technical Documentation   	|   	|   	|   	|   	|   	|
-|Marketing/Communications   	|   	|   	|   	|   	|   	|
+|Marketing/Comm.   	|   	|   	|   	|   	|   	|
 |Project Management   	| Livia  	| Brian  	| -  	| -  	| -  	|
-|Knight Foundation Liaison   	| Brian  	| -  	| Livia, Matt  	| -  	| -  	|
+|Knight Fdn. Liaison   	| Brian  	| -  	| Livia, Matt  	| -  	| -  	|
 |*   	|   	|   	|   	|   	|   	|
 
 Project Management
