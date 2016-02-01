@@ -5,13 +5,13 @@
 |Newsroom Adoption   	|   	|   	|   	|   	|   	|
 |Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
 |DevOps   	|   	|   	|   	|   	|   	|
-|Data Collection/Tracking   	|   	|   	|   	|   	|   	|
-|Back-end Development   	|   	|   	|   	|   	|   	|
-|Front-End Development   	|   	|   	|   	|   	|   	|
-|Technical Documentation   	|   	|   	|   	|   	|   	|
+|Data Collection   	|   	|   	|   	|   	|   	|
+|Back-end Dev   	|   	|   	|   	|   	|   	|
+|Front-End Dev   	|   	|   	|   	|   	|   	|
+|Technical Docs   	|   	|   	|   	|   	|   	|
 |Marketing/Comm.   	|   	|   	|   	|   	|   	|
 |Project Management   	| Livia  	| Brian  	| -  	| -  	| -  	|
-|Knight Fdn. Liaison   	| Brian  	| -  	| Livia, Matt  	| -  	| -  	|
+|Knight Liaison   	| Brian  	| -  	| Livia, Matt  	| -  	| -  	|
 |*   	|   	|   	|   	|   	|   	|
 
 Project Management
