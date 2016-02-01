@@ -6,7 +6,7 @@
 |Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
 |DevOps   	| Matt  	| Brian  	| -  	| Brian  	| Livia  	|
 |Data Collection   	|   	|   	|   	|   	|   	|
-|Back-end Dev   	| Matt  	| Brian  	| -  	| -  	| David  	| Livia
+|Back-end Dev   	| Matt  	| Brian  	| -   	| David  	| Livia
 |Front-End Dev   	| Matt  	| Brian  	| Livia  	| -   	| -  	|
 |Technical Docs   	|   	|   	|   	|   	|   	|
 |Marketing/Comm.   	|   	|   	|   	|   	|   	|
