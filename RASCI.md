@@ -1,11 +1,11 @@
 | ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulting  	|Informed  	|
 |---	|---	|---	|---	|---	|---	|
-|Technical Architecture   	|   	|   	|   	|   	|   	|
+|Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
 |UX Design   	|   	|   	|   	|   	|   	|
 |Metrics Design   	|   	|   	|   	|   	|   	|
 |Newsroom Adoption   	|   	|   	|   	|   	|   	|
 |DevOps   	|   	|   	|   	|   	|   	|
-|Data Collection and Tracking   	|   	|   	|   	|   	|   	|
+|Data Collection/Tracking   	|   	|   	|   	|   	|   	|
 |Back-end Development   	|   	|   	|   	|   	|   	|
 |Front-End Development   	|   	|   	|   	|   	|   	|
 |Technical Documentation   	|   	|   	|   	|   	|   	|
