@@ -1,7 +1,7 @@
 | ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulted  	|Informed  	|
 |---	|---	|---	|---	|---	|---	|
 |UX Design   	| Livia  	| Brian  	| Matt  	| -  	| -  	|
-|Metrics Design   	|   	|   	|   	|   	|   	|
+|Metrics Design   	| Livia  	| Brian  	| Matt   	| Tyler, Steve & team  	| -  	|
 |Newsroom Adoption   	|   	|   	|   	|   	|   	|
 |Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
 |DevOps   	| Matt  	| Brian  	| -  	| Brian  	| Livia  	|
