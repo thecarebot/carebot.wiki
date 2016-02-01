@@ -1,18 +1,18 @@
 | ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulting  	|Informed  	|
 |---	|---	|---	|---	|---	|---	|
-|Project Management   	|   	|   	|   	|   	|   	|
 |Technical Architecture   	|   	|   	|   	|   	|   	|
 |UX Design   	|   	|   	|   	|   	|   	|
-|Knight Foundation Liaison   	|   	|   	|   	|   	|   	|
-|Front-End Development   	|   	|   	|   	|   	|   	|
-|Back-end Development   	|   	|   	|   	|   	|   	|
-|DevOps   	|   	|   	|   	|   	|   	|
-|Newsroom Adoption   	|   	|   	|   	|   	|   	|
 |Metrics Design   	|   	|   	|   	|   	|   	|
+|Newsroom Adoption   	|   	|   	|   	|   	|   	|
+|DevOps   	|   	|   	|   	|   	|   	|
+|Data Collection and Tracking   	|   	|   	|   	|   	|   	|
+|Back-end Development   	|   	|   	|   	|   	|   	|
+|Front-End Development   	|   	|   	|   	|   	|   	|
 |Technical Documentation   	|   	|   	|   	|   	|   	|
 |Marketing/Communications   	|   	|   	|   	|   	|   	|
-|Data Collection and Tracking   	|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|   	|
+|Project Management   	|   	|   	|   	|   	|   	|
+|Knight Foundation Liaison   	|   	|   	|   	|   	|   	|
+|*   	|   	|   	|   	|   	|   	|
 
 Project Management
 Technical Architecture
