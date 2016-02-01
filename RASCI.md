@@ -1,17 +1,17 @@
 | ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulting  	|Informed  	|
 |---	|---	|---	|---	|---	|---	|
-|Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
-|UX Design   	|   	|   	|   	|   	|   	|
+|UX Design   	| Livia  	| Brian  	| Matt  	| -  	| -  	|
 |Metrics Design   	|   	|   	|   	|   	|   	|
 |Newsroom Adoption   	|   	|   	|   	|   	|   	|
+|Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
 |DevOps   	|   	|   	|   	|   	|   	|
 |Data Collection/Tracking   	|   	|   	|   	|   	|   	|
 |Back-end Development   	|   	|   	|   	|   	|   	|
 |Front-End Development   	|   	|   	|   	|   	|   	|
 |Technical Documentation   	|   	|   	|   	|   	|   	|
 |Marketing/Communications   	|   	|   	|   	|   	|   	|
-|Project Management   	|   	|   	|   	|   	|   	|
-|Knight Foundation Liaison   	|   	|   	|   	|   	|   	|
+|Project Management   	| Livia  	| Brian  	| -  	| -  	| -  	|
+|Knight Foundation Liaison   	| Brian  	| -  	| Livia, Matt  	| -  	| -  	|
 |*   	|   	|   	|   	|   	|   	|
 
 Project Management
