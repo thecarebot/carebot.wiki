@@ -4,76 +4,63 @@ See below for the break-down and definition of each activity:
 
 | ACTIVITY  	| Responsible  	|Accountable  	|Supporting  	|Consulted  	|Informed  	|
 |---	|---	|---	|---	|---	|---	|
-|UX Design   	| Livia  	| Brian  	| Matt  	| -  	| -  	|
-|Metrics Design   	| Livia  	| Brian  	| Matt   	| Tyler, Steve & team  	| -  	|
-|Newsroom Adoption   	| Livia  	| Brian  	| Brian  	| -  	| Matt  	|
-|Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
+|Back-end Dev   	| Matt  	| Brian  	| -   	| David  	| Livia
 |DevOps   	| Matt  	| Brian  	| -  	| Brian  	| Livia  	|
 |Data Collection   	| Matt  	| Brian  	| Livia  	| -  	| -  	|
-|Back-end Dev   	| Matt  	| Brian  	| -   	| David  	| Livia
 |Front-End Dev   	| Matt  	| Brian  	| Livia  	| -   	| -  	|
-|Technical Docs   	| Responsible  	| David  	| Livia  	| Brian  	| -  	|
-|Marketing/Comm.   	| Livia  	| Brian  	| Matt  	| -  	|   	|
-|Project Management   	| Livia  	| Brian  	| -  	| -  	| -  	|
 |Knight Liaison   	| Brian  	| -  	| Livia, Matt  	| -  	| -  	|
+|Marketing/Comm.   	| Livia  	| Brian  	| Matt  	| -  	|   	|
+|Metrics Design   	| Livia  	| Brian  	| Matt   	| Tyler, Steve & team  	| -  	|
+|Newsroom Adoption   	| Livia  	| Brian  	| Brian  	| -  	| Matt  	|
+|Project Management   	| Livia  	| Brian  	| -  	| -  	| -  	|
+|Technical Architecture   	| Matt  	| David  	| -  	| -  	| Livia, Brian  	|
+|Technical Docs   	| Responsible  	| David  	| Livia  	| Brian  	| -  	|
+|UX Design   	| Livia  	| Brian  	| Matt  	| -  	| -  	|
 |*   	|   	|   	|   	|   	|   	|
 
 ### Break-down of activities:
 
-Project management
-* run iteration reviews
-* ticket shuffle
-* make sure things committed get done
+Back-end dev
 
-Technical architecture
-* design how it gets built: code, DB, etc
-* code reviews
+DevOps
+* servers
+* security
 
-UX Design
-* users flows
-* UI design
-* research and testing with users
+Front-end dev
 
 Knight Liaison 
 * overall management
 * ongoing communication
 * contracts
 
-Front-end dev
-
-Back-end dev
-
-Devops
-* servers
-* security
+Metrics design
+* identifying meaningful metrics
+* inventorying metrics
+* research
 
 Newsroom adoption
 * work with teams to adopt carebot
 * assess usage impact
 * establish relationship with team
 
-Metric design
-* identifying meaningful metrics
-* inventorying metrics
-* research
+Project management
+* run iteration reviews
+* ticket shuffle
+* make sure things committed get done
 
 Technical documentation
 * Bootstrapping Readme
 * Additional technical documentation
 
+Technical architecture
+* design how it gets built: code, DB, etc
+* code reviews
+
 Marketing/communications
 * Twitter
 * Public project site 
 
-Project Management
-Technical Architecture
 UX Design
-Knight Foundation Liaison
-Front-End Development
-Back-end Development
-DevOps
-Newsroom Implementation
-Metrics Design
-Technical Documentation
-Marketing and Communications
-Data Collection and Tracking
+* users flows
+* UI design
+* research and testing with users
