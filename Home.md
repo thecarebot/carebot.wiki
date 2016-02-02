@@ -1,5 +1,12 @@
+"Meaningful analytics for journalism"
+
+### Goals
+1. Celebrate success: help teams recognize their efforts made people care.
+2. Tell better stories: help teams identify effective storytelling patterns.
+3. Do things differently: help teams calibrate their focus and staffing.
 
 ### Milestones, Scope and Objectives
+Gall’s Law! "All complex systems that work evolved from simpler systems that worked"
 1. [Phase One](https://github.com/thecarebot/carebot/wiki/Phase-One)
 2. [Phase Two](https://github.com/thecarebot/carebot/wiki/Phase-One)
 3. ...
