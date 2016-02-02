@@ -1,15 +1,17 @@
-There is no wrong way to categorize stories. However, when comparing performance across stories, users want to compare like stories; apples to apples. This taxonomy creates a set of simplifying assumptions so that story measures and indicators can be compared to those of stories most like them.
+There is no wrong way to categorize stories. However, when comparing performance across stories, users want to compare like stories; apples to apples. 
 
-Note: This taxonomy reflects the realities of the NPR Visuals teams and the nature of stories told by this team. It can be further expanded with a variety of types and expressions for further comparison.
+This taxonomy creates a set of simplifying assumptions so that story measures and indicators can be compared to those of stories most like them.
 
-# Pacing
+Note: This taxonomy reflects the realities of the NPR Visuals teams and the nature of stories told by this team, grounded in interviews with team members. The set accommodates further expansion with a variety of types and expressions should the scope of comparisons increase.
+
+## Pacing
 Who drives the storytelling rhythm during viewing
 
 ### Values
 * Self-paced: the story progresses according to continuous user interaction. (default)
 * Auto-advance: the story progresses on its own after user's first interaction.
 
-# Dominant Media
+## Dominant Media
 What media is most central to the storytelling (not just what there is more of)
 
 ### Values
@@ -20,7 +22,7 @@ What media is most central to the storytelling (not just what there is more of)
 * Audio
 * Video
 
-# Project Type
+## Project Type
 The nature of the storytelling device, from the user's perspective.
 
 ### Values
@@ -29,7 +31,7 @@ The nature of the storytelling device, from the user's perspective.
 * Quiz: user selects/inputs answers to a series of questions that are computed for a resulting score or conclusion.
 * Playlist: user receives an organized sequence of media 
 
-# Interaction Model
+## Interaction Model
 The method by which the user navigates the story.
 
 ### Values
