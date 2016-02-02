@@ -1,4 +1,7 @@
-There is no wrong way to categorize stories. However, when comparing performance across stories, users want to compare like stories; apples to apples. 
+> "Organizing is what you do before you do something, so that when you do it, it is not all mixed up."
+—A. A. Milne
+
+There is no wrong way to categorize stories. However, when comparing performance across stories, users want to compare like stories; apples to apples. Comparing to broad averages across story types dilutes the insight and often obscures what is distinct about a specific story and its performance. 
 
 This taxonomy creates a set of simplifying assumptions so that story measures and indicators can be compared to those of stories most like them.
 
