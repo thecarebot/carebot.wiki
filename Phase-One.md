@@ -1,7 +1,4 @@
-
-
-
-Phase One: Graphics!
+# Phase One: Graphics!
 
 ### Objectives
 1. Graphics stories tracked for one key metric and reported as notifications in Slack:
