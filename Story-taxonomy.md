@@ -7,13 +7,6 @@ This taxonomy creates a set of simplifying assumptions so that story measures an
 
 Note: This taxonomy reflects the realities of the NPR Visuals teams and the nature of stories told by this team, grounded in interviews with team members. The set accommodates further expansion with a variety of types and expressions should the scope of comparisons increase.
 
-## Pacing
-Who drives the storytelling rhythm during viewing
-
-### Values
-* Self-paced: the story progresses according to continuous user interaction. (default)
-* Auto-advance: the story progresses on its own after user's first interaction.
-
 ## Dominant Media
 What media is most central to the storytelling (not just what there is more of)
 
@@ -24,6 +17,13 @@ What media is most central to the storytelling (not just what there is more of)
 * Animation/loops
 * Audio
 * Video
+
+## Pacing
+Who drives the storytelling rhythm during viewing
+
+### Values
+* Self-paced: the story progresses according to continuous user interaction. (default)
+* Auto-advance: the story progresses on its own after user's first interaction.
 
 ## Project Type
 The nature of the storytelling device, from the user's perspective.
