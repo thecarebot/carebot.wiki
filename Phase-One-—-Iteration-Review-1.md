@@ -1,4 +1,5 @@
 Phase One — Iteration Review 1
+Livia, Matt, Brian
 February 4, 2016
 
 ## What we accomplished
