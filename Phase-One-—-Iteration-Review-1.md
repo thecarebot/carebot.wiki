@@ -15,6 +15,7 @@
 * Walk through the Carebot tracker
 * Walk through the notifications draft
 * Discuss what we need done by the next iteration review
+* Address the open questions below
 
 ## Next Iteration (Goals)
 * 
