@@ -1,14 +1,14 @@
     Phase One — Iteration Review 1
     February 4, 2016
     Livia, Matt, Brian
-
 ***
 
 ## What we accomplished
 * Completed technical set up, project logistics, collaboration decisions, background reading.
 * Started the tracker component
 * Started bot interaction design - notifications content and flow
-* Adjusted scope for Phase One ('Linger Rate' metric)
+* Adjusted scope for [Phase One](https://github.com/thecarebot/carebot/wiki/Phase-One)
+ ('Linger Rate' metric)
 * Discussed Phase Two possibility with Tasneem
 
 ## Today's plan
