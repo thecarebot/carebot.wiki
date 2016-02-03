@@ -12,13 +12,13 @@
 * Discussed Phase Two possibility with Tasneem
 
 ## Today's plan
-* Walk through the Carebot tracker
-* Walk through the notifications draft
-* Discuss what we need done by the next iteration review
-* Address the open questions below
+* Walk through the Carebot tracker (Matt)
+* Walk through the notifications draft (Livia)
+* Discuss what we need done by the next iteration review (all)
+* Address the open questions below (all)
 
 ## Next Iteration (Goals)
-* 
+*  
 * 
 * 
 
