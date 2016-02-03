@@ -6,11 +6,12 @@
 3. Do things differently: help teams calibrate their focus and staffing.
 
 ### Milestones, Scope and Objectives
-Gall’s Law! "All complex systems that work evolved from simpler systems that worked"
 1. [Phase One](https://github.com/thecarebot/carebot/wiki/Phase-One)
 2. [Phase Two](https://github.com/thecarebot/carebot/wiki/Phase-One)
 3. ...
 147. Present Prototype to Knight Foundation
+Note: Gall’s Law! "All complex systems that work evolved from simpler systems that worked"
+
 
 ### Carebot in the media
 * ["NPR is building an analytics bot that emphasizes caring over clicks"](http://www.poynter.org/2015/npr-is-building-an-analytics-bot-that-emphasizes-caring-over-clicks/382681/) — Poynter, Nov 4, 2015
