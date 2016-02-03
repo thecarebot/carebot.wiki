@@ -19,6 +19,6 @@ February 4, 2016
 * 
 
 ### Questions
-1. 
+1. Does it make sense to do Code Switch stories next? Metric would be completion rate (good), but new feature would be dashboard and/or email, not Slack bot.
 2. 
 3. 
