@@ -1,5 +1,4 @@
 February 4, 2016
-
 Livia, Matt, Brian
 
 ## What we accomplished
