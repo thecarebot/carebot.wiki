@@ -23,5 +23,5 @@
 
 ### Questions
 1. Does it make sense to do Code Switch stories next? Metric would be completion rate (good), but new feature would be dashboard and/or email, not Slack bot.
-2. 
+2. Will Visuals have moved to Slack with some days to spare before we introduce Carebot? 
 3. 
