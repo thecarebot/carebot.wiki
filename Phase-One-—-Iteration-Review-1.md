@@ -1,0 +1,24 @@
+Phase One — Iteration Review 1
+February 4, 2016
+
+## What we accomplished
+* Completed technical set up, project logistics, collaboration decisions, background reading.
+* Started the tracker component
+* Started bot interaction design - notifications content and flow
+* Adjusted scope for Phase One ('Linger Rate' metric)
+* Discussed Phase Two possibility with Tasneem
+
+## Today's plan
+* Walk through the Carebot tracker
+* Walk through the notifications draft
+* Discuss what we need done by the next iteration review
+
+## Next Iteration (Goals)
+* 
+* 
+* 
+
+### Questions
+1. 
+2. 
+3. 
