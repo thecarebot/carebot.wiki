@@ -1,5 +1,8 @@
-February 4, 2016
-Livia, Matt, Brian
+    Phase One — Iteration Review 1
+    February 4, 2016
+    Livia, Matt, Brian
+
+***
 
 ## What we accomplished
 * Completed technical set up, project logistics, collaboration decisions, background reading.
