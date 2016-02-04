@@ -26,7 +26,8 @@
 * Invite David Eads to the next iteration review.
 
 **Notifications**
-![whiteboard!](https://pbs.twimg.com/media/CaUXQCvWEAABdaZ.jpg:small)
+
+* ![whiteboard!](https://pbs.twimg.com/media/CaUXQCvWEAABdaZ.jpg:small)
 * Two important factors: time of day story is published makes trigger timing a moving target to define the best/most useful timing for notifications. also, since story performance is highly dependent on promotion (HP and facebook), not having those triggers makes the metric reporting less useful. This needs to exist at some point but we can start without. 
 * Do notifications get sent to individuals or the whole channel? A: The whole channel.
 * Will compound notifications over days of adding new stories get overwhelming? A: Yes, that's why we need to keep the total number of updates per story manageable (current ceiling is 9). Idea: Aggregate notifications for multiple stories on 2nd and/or 3rd days (like the email would).
