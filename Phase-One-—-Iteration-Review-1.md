@@ -18,8 +18,8 @@
 
 ## Next Iteration (2/11)
 *  Send results to analytics server
-* 
-* 
+*  Start a Slackbot 
+*  Start on Reports (if slackbot is straightforward)
 
 *** 
 
