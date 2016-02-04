@@ -22,6 +22,7 @@
 * What are the increment buckets? A: Same as originally used by Tyler. 1 minute is a long time to look at a graphic, but we'll see what the data tells us. It may be better (later) to keep to 10 sec increments from zero to 1.5 or 2 minutes.
 * What is there is more than one graphic per page? A: tracker tracks graphics individually. 1+ situations become more complex on the notification side but not on tracker.
 * Are there other page events we should track? A: Maybe things like next button in case graphic is in a slideshow. 
+* Invite David Eads to the next iteration review.
 
 **Notifications**
 * Two important factors: time of day story is published makes trigger timing a moving target to define the best/most useful timing for notifications. also, since story performance is highly dependent on promotion (HP and facebook), not having those triggers makes the metric reporting less useful. This needs to exist at some point but we can start without. 
