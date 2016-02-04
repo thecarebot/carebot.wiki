@@ -22,7 +22,8 @@
 * Start on Reports (if slackbot is straightforward)
 * Finalized language, volume, frequency and triggers documented
 * Slack-specific presentation decision
-* 
+* (server access)
+* Make decisions about scope of phase 2
 
 *** 
 
