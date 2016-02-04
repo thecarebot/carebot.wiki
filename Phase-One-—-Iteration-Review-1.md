@@ -17,9 +17,12 @@
 * Address the open questions below (all)
 
 ## Next Iteration (2/11)
-*  Send results to analytics server
-*  Start a Slackbot 
-*  Start on Reports (if slackbot is straightforward)
+* Send results to analytics server
+* Start a Slackbot 
+* Start on Reports (if slackbot is straightforward)
+* Finalized language, volume, frequency and triggers documented
+* Slack-specific presentation decision
+* 
 
 *** 
 
