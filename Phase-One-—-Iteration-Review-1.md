@@ -17,7 +17,7 @@
 * Address the open questions below (all)
 
 ## Next Iteration (2/11)
-*  
+*  Send results to analytics server
 * 
 * 
 
