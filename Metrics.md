@@ -30,3 +30,14 @@ Of the people who started, how many finished?
 ## [Read Time / Total Time Reading](https://medium.com/data-lab/mediums-metric-that-matters-total-time-reading-86c4970837d5#.otwa46ny7)
 
 > Read time is based on the average reading speed of an adult (roughly 275 WPM). We take the total word count of a post and translate it into minutes. Then, we add 12 seconds for each inline image. Boom, read time.
+
+## Social Media
+
+### Shares, Retweets 
+
+### Replies
+
+### Social Circles
+
+Hard to measure. BUT what if we could know things like "This article resonated among young Russian chess players, who shared it more than any other social cluster"? 
+
