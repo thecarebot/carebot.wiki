@@ -1,6 +1,6 @@
     Phase One — Iteration Review 2
     February 11, 2016
-    Livia, Matt, Brian
+    Livia, Matt, Brian, David
 
 ## What We Accomplished
 * Completed tracker component
@@ -18,11 +18,12 @@
 ### Notes
 
 ## Next Iteration (2/18)
+* fix embbed code not working in Seamus
+* real stories tracked by end of this week
+* make carebot hooked up and deployed
+* get carebot reading spreadsheet
+* calculate the metric it reports
 * 
-* 
-* 
-* 
-*
 
 *** 
 
