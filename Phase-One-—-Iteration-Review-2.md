@@ -4,9 +4,9 @@
 
 ## What We Accomplished
 * Completed tracker component
-* Completed sending data to GA
-* Started Slackbot
 * Completed bot interaction design - notifications content and flow
+* Started sending data to GA
+* Started Slackbot
 * Started documentation for metrics, set-up and workflow
 * Server access?
 
