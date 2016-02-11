@@ -28,6 +28,6 @@
 *** 
 
 ### Questions
-1. Does it make sense to do Code Switch stories next? Metric would be completion rate (good), but new feature would be dashboard and/or email, not Slack bot. A: 
+1. Does it make sense to do Code Switch stories next? Metric would be completion rate (good), but new feature would be dashboard and/or email, not Slack bot. A: Look into Education team as an option, if they are in Slack. Also: The Two-Way (prolific, interesting to test volume of notifications), scope of story may be less in line with Carebot. Maybe Arts. Come back to Code Switch later. Possiblt: NPR Visuals photos and illustration (maybe bring in HP scraper), complete story and linger time with + without photos.
 2. Will Visuals have [moved to Slack](https://github.com/thecarebot/carebot/issues/27) with some days to spare before we introduce Carebot? Does it make sense for Graphics to move independently (they'll have to run Slack AND Hipchat) A: 
 3. 
