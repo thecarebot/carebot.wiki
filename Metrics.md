@@ -14,3 +14,19 @@
 "People spent 50 hours looking at your graphics today!"
 
 Probably not a good metric because it's a proxy for pageviews (1,000,000 10-second views is a lot more time than 
+
+## Interaction Rate
+
+"50% of people [played audio]
+
+## Completion Rate
+
+Did someone get all the way through the piece? 
+
+## [Engaged User Completion Rate](http://blog.apps.npr.org/2015/11/19/sequential-visual-stories.html)
+
+Of the people who started, how many finished? 
+
+## [Read Time / Total Time Reading](https://medium.com/data-lab/mediums-metric-that-matters-total-time-reading-86c4970837d5#.otwa46ny7)
+
+> Read time is based on the average reading speed of an adult (roughly 275 WPM). We take the total word count of a post and translate it into minutes. Then, we add 12 seconds for each inline image. Boom, read time.
