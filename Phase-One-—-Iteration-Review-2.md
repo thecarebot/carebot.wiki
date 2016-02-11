@@ -17,8 +17,6 @@
 4. Address the open questions below (all)
 
 ### Notes
-**Tracker**
-
 * Do we trigger the graphics tracker only when the whole graphic is in full view or a part or a specific amount/percentage? A: Capture partials (any) because graphics can be larger than the viewport in several circumstances, specially in small screen sizes.
 * CMS integration is working but erratically; Matt will add instrumentation to diagnose why.
 * Long-term an alternate approach may be more suitable with Pym.js doing more of the work within the graphic rather than on the parent page. Current approach appropriate for current scope.
