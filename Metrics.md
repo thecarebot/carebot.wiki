@@ -37,7 +37,13 @@ Of the people who started, how many finished?
 
 ### Replies
 
+Did people actually have a discussion about the piece, or was it only shared outbound? 
+
 ### Social Circles
 
 Hard to measure. BUT what if we could know things like "This article resonated among young Russian chess players, who shared it more than any other social cluster"? 
+
+### Sampling messages
+
+Rather than _volume_ of messages, where there any exceptional shares or responses? Messages that got more shares, retweets, or replies? What does a sampling of responses look like? (Give people actual examples of the text people wrote in response) 
 
