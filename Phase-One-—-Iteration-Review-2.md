@@ -12,18 +12,20 @@
 
 ## Today's Plan
 1. Walk through tracker (Matt)
-2. Discuss what we need done by the next iteration review (all)
-3. Address the open questions below (all)
+2. Walk through interaction design (Livia)
+3. Discuss what we need done by the next iteration review (all)
+4. Address the open questions below (all)
 
 ### Notes
 
 ## Next Iteration (2/18)
-* fix embbed code not working in Seamus
-* real stories tracked by end of this week
-* make carebot hooked up and deployed
-* get carebot reading spreadsheet
-* calculate the metric it reports
-* 
+* Fix embed code not working in Seamus
+* Real stories tracked by end of this week
+* Hook up and deploy to server
+* Get Carebot to read from spreadsheet
+* Have Carebot calculate the indicator it reports
+* Iterate wording and timing of messages
+* Determine next team, metrics and features to work on
 
 *** 
 
