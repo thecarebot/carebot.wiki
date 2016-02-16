@@ -39,6 +39,6 @@ Possible variation to include the first graphic from the story. It would help co
 
 # Variation 1.2
 
-Screenshot: ![https://www.dropbox.com/s/94100d5fg36qt0w/carebot-slack-1.2.png?dl=0](Carebot Slack messaging UI 1.2)
+Screenshot: [https://www.dropbox.com/s/94100d5fg36qt0w/carebot-slack-1.2.png?dl=0](Carebot Slack messaging UI 1.2)
 
 Possible variation displaying an indicator of which message out of the total messages for a given story, to offer a sense of place in the progression.
