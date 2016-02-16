@@ -1,8 +1,6 @@
 # Version 1.0
 
-[thing](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png)
-
-![thing](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png)
+[Carebot Slack messaging UI 1.0](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png)
 
 ## Notes
 Carebot is implemented in Slack as a bot account (automatically displaying the “BOT” tag), but for [Phase One](https://github.com/thecarebot/carebot/wiki/Phase-One) implementation is broadcasting only (no 2-way interactions). 
@@ -33,8 +31,8 @@ Pacing and frequency:
 * 8th message, 2nd day midnight + 15 hours
 * 9th message, immediately after 8th message
 
-Version 1.1
+Variation 1.1
 
-![1.1](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.1.png?dl=0)
+[Carebot Slack messaging UI 1.1](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.1.png?dl=0)
 
 Possible variation to include the first graphic from the story. It would help confirm the graphic has been successfully published (for stories where graphics author is not responsible for publishing). Also a secondary validation that graphic is displayed as expected. It additionally helps break the flow of messages to indicate a new cycle of tracking is starting.
