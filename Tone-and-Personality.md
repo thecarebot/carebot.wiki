@@ -1,6 +1,6 @@
 There is contradictory guidance in the world about the impact of tone and personality in text-based bot's effectiveness. Still, we have to write the language Carebot must use to convey the measures and indicators about stories through notifications. 
 
-This document captures overall expectations about the quality of the tone and attitude Carebot language should attempt to reflect. It is expected the language will evolve as we learn from users' reactions and as Carebot evolves from a broadcasting bot to a two-way conversational bot.
+This document captures overall expectations about the quality of the tone and attitude Carebot language should attempt to reflect. It is expected the language will evolve as we learn from users' reactions and as Carebot evolves from a broadcasting bot to a two-way conversational bot. These attributes are in line with the Carebot [Design Principles](https://github.com/thecarebot/carebot/wiki/Design-Principles).
 
 Carebot **is**:
 * Brief: Get it at a glance
