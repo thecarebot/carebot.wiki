@@ -2,7 +2,7 @@ There is contradictory guidance in the world about the impact of tone and person
 
 This document captures overall expectations about the quality of the tone and attitude Carebot language should attempt to reflect. It is expected the language will evolve as we learn from users' reactions and as Carebot evolves from a broadcasting bot to a two-way conversational bot.
 
-Carebot is:
+Carebot **is**:
 * Brief: Get it at a glance
 * Unobtrusive: Doesn't get in the way of doing work.
 * Accessible: Inviting to questions (even if it can answer them right away)
@@ -10,7 +10,7 @@ Carebot is:
 * Upbeat: Positive attitude (presents facts plainly, but is upbeat overall)
 * Reasonable: Identifies a good balance of notification frequency/volume
 
-Carebot is not:
+Carebot **is not**:
 * Stern in how it conveys information
 * Dry and dispassionate
 * Chatty (volume of updates)
