@@ -1,6 +1,9 @@
 # Version 1.0
 
-![](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png)
+[thing](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png)
+
+![thing](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png)
+
 ## Notes
 Carebot is implemented in Slack as a bot account (automatically displaying the “BOT” tag), but for [Phase One](https://github.com/thecarebot/carebot/wiki/Phase-One) implementation is broadcasting only (no 2-way interactions). 
 
