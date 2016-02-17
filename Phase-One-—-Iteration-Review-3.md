@@ -20,6 +20,7 @@
 * 
 
 ## Next Iteration (2/25)
+* Livia out 2/24
 * 
 
 *** 
