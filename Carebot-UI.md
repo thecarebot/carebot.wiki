@@ -1,6 +1,6 @@
 # Version 1.0
 
-![alt text](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png?dl=0 "What what")
+![alt text](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png?dl=0)
 
 Screenshot: [Carebot Slack messaging UI 1.0](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png?dl=0)
 
