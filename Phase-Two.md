@@ -1,13 +1,14 @@
 # Phase Two: [TBD]!
 
 ### Objectives
-1. [desk] [story types] tracked for [metric] and reported as [slackbot notifications]:
-2. 
+1. NPR Visuals pictures desk (photo and illustrations) for story completion rate and reported as slackbot notifications
+2. Learn from Phase One — Graphics implementation
+3. Plan Phase Three
 
 ### Scope
-* Stories: 
-* Metrics: 'Completion Rate' and/or 'Shares per 1k users'
-* Features: End-to-end data collection, storing, reporting, notifying.
+* Stories: picture stories (Seamus published stories with photography and illustration touched by NPR visuals)
+* Metrics: 'Story Completion Rate'
+* Features: End-to-end data collection, storing, reporting, notifying as slackbot
 
 ### Success metrics
 * Lessons learned from technical challenges (what worked/didn't).
