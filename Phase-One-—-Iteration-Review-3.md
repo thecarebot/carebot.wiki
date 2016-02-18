@@ -6,10 +6,11 @@
 * Fixed embed code not working in Seamus
 * Have a real story successfully tracked
 * Hooked up and deploy to server
-* Got Carebot to read from spreadsheet
 * Had Carebot calculate the indicator it reports
 * Iterated wording and timing of messages
 * Determined next team, metrics and features to work on
+* Added DB to track the stories
+* Slack command to track (diagnostic)
 
 ## Today's Plan
 1. Walk through Carebot slackbot in action (Matt)
@@ -21,14 +22,16 @@
 
 ## Next Iteration (2/25)
 * Note: Livia out 2/24
+* Add JS page visibility API
+* add histogram with time buckets
+* Look into agate/other for chart image
+* adding spreadsheet
 * Lessons learned from graphics after one week of Carebot
 * Finalized and confirmed final scope of Phase Two
 * Add new metric(s) to tracker
 * Document new metric(s)
-* NPR API access?
-* Repurpose/refactor Graeae HP scraper?
-* Carebot DB?
-* Production server?
+* Carebot spreadsheet/auto-discover GA
+* Production server (make room on Slack integration)
 
 *** 
 
