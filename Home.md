@@ -1,4 +1,4 @@
-"Meaningful analytics for journalism"
+Learn [about Carebot](https://github.com/thecarebot/carebot) before jumping in. This wiki is used for active project documentation, references and day-to-day activities.
 
 ### Goals
 1. Celebrate success: help teams recognize their efforts made people care.
