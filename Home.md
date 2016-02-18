@@ -7,9 +7,10 @@ Learn [about Carebot](https://github.com/thecarebot/carebot) before jumping in. 
 
 ### Milestones, Scope and Objectives
 1. [Phase One](https://github.com/thecarebot/carebot/wiki/Phase-One)
-2. [Phase Two](https://github.com/thecarebot/carebot/wiki/Phase-One)
-3. ...
-147. Present Prototype to Knight Foundation
+2. [Phase Two](https://github.com/thecarebot/carebot/wiki/Phase-Two)
+3. [Phase Three](https://github.com/thecarebot/carebot/wiki/Phase-Three)
+4. [Phase Four](https://github.com/thecarebot/carebot/wiki/Phase-Four)
+5. Present Prototype to Knight Foundation
 
 Note: Gall’s Law! "All complex systems that work evolved from simpler systems that worked"
 
