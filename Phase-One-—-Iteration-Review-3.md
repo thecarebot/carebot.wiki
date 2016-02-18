@@ -25,8 +25,7 @@
 
 ## Next Iteration (2/25)
 * Add JS page visibility API
-* add histogram with time buckets
-* Look into agate/other for chart image
+* Add histogram with time buckets (Look into agate/other for chart image)
 * adding spreadsheet
 * Lessons learned from graphics after one week of Carebot
 * Finalize and confirm final scope of Phase Two
