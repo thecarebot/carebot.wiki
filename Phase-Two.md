@@ -1,22 +1,23 @@
 # Phase Two: Story Completion!
 
 ### Objectives
-1. NPR Visuals pictures desk (photo and illustrations) for story completion rate and reported as slackbot notifications
-2. Learn from Phase One — Graphics implementation
+1. Add story completion rate to reporting on graphics stories via slackbot notifications
+2. Learn from and iterate on Phase One
 3. Plan Phase Three
 
 ### Scope
 * Stories: stick with graphics stories
-* Metrics: 'Story Completion Rate' - "scroll depth up to comments"
-* Features: End-to-end data collection, storing, reporting, notifying as slackbot
+* Metrics: New 'Story Completion Rate' indicator, using new 'scroll depth up to comments' metric
+* Features: Same end-to-end data collection, storing, reporting, notifying as slackbot (adding DB)
 
 ### Notes
-* carebot tracker needs to be included in the stories
-* method to identify what stories were touched by NPR Visuals Pic desk (auto detect most desirable versus cat party form)
-* figure out how to route the stories to the right channel (implement story taxonomy or something simpler now ie: deducing from the API)
-* should we do individual story notifications or summaries of multiple stories over time?
-* picture stories has two controls/comparison: no photos and photos someone else touched.
-* What are we measuring and why? Picture effectiveness?
+* Idea 1: focus on NPR Visuals picture desk:
+  * carebot tracker needs to be included in the stories
+  * method to identify what stories were touched by NPR Visuals Pic desk (auto detect most desirable versus cat party form)
+  * figure out how to route the stories to the right channel (implement story taxonomy or something simpler now ie: deducing from the API)
+  * should we do individual story notifications or summaries of multiple stories over time?
+  * picture stories has two controls/comparison: no photos and photos someone else touched.
+  * What are we measuring and why? Picture effectiveness?
 * alternate idea: completion rate on graphics stories instead of adding new scope of stories
 * Danielle would be interested in completion rate in graphics - maybe she can add tracking to all her stories for a control.
 * Engaged completion rate - people who started and finished a written story.
