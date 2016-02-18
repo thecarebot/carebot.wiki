@@ -14,7 +14,7 @@
 ## Today's Plan
 1. Walk through Carebot slackbot in action (Matt)
 2. Discuss scope of Phase Two (all)
-3. Address the open questions below (all)
+3. Address open questions (all)
 
 ### Notes
 * 
@@ -23,11 +23,12 @@
 * Note: Livia out 2/24
 * Lessons learned from graphics after one week of Carebot
 * Finalized and confirmed final scope of Phase Two
-* Tracker for new metric(s)
+* Add new metric(s) to tracker
 * Document new metric(s)
-* NPR API access
-* Repurpose/refactor Graeae HP scraper
+* NPR API access?
+* Repurpose/refactor Graeae HP scraper?
 * Carebot DB?
+* Production server?
 
 *** 
 
