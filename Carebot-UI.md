@@ -1,6 +1,5 @@
 # Version 1.0
 
-Screenshot: 
 ![Carebot Slack messaging UI 1.0](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png?dl=1)
 
 ## Notes
@@ -34,14 +33,12 @@ Pacing and frequency:
 
 # Variation 1.1
 
-Screenshot: 
 ![Carebot Slack messaging UI 1.1](https://www.dropbox.com/s/lnku4sk7r5h7kbi/carebot-slack-1.1.png?dl=1)
 
 Possible variation to include the first graphic from the story. It would help confirm the graphic has been successfully published (for stories where graphics author is not responsible for publishing). Also a secondary validation that graphic is displayed as expected. It additionally helps break the flow of messages to indicate a new cycle of tracking is starting.
 
 # Variation 1.2
 
-Screenshot: 
 ![Carebot Slack messaging UI 1.2](https://www.dropbox.com/s/94100d5fg36qt0w/carebot-slack-1.2.png?dl=1)
 
 Possible variation displaying an indicator of which message out of the total messages for a given story, to offer a sense of place in the progression.
