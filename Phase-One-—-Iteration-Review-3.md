@@ -20,8 +20,14 @@
 * 
 
 ## Next Iteration (2/25)
-* Livia out 2/24
-* 
+* Note: Livia out 2/24
+* Lessons learned from graphics after one week of Carebot
+* Finalized and confirmed final scope of Phase Two
+* Tracker for new metric(s)
+* Document new metric(s)
+* NPR API access
+* Repurpose/refactor Graeae HP scraper
+* Carebot DB?
 
 *** 
 
