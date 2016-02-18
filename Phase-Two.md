@@ -7,7 +7,7 @@
 
 ### Scope
 * Stories: stick with graphics stories
-* Metrics: New 'Story Completion Rate' indicator, using new 'scroll depth up to comments' metric - (will be documented in detail(https://github.com/thecarebot/carebot/blob/master/metrics.md)
+* Metrics: New 'Story Completion Rate' indicator, using new 'scroll depth up to comments' metric - [will be documented in detail](https://github.com/thecarebot/carebot/blob/master/metrics.md)
 * Features: Same end-to-end data collection, storing, reporting, notifying as slackbot (adding DB)
 
 ### Notes
