@@ -1,4 +1,4 @@
-# Phase Two: [TBD]!
+# Phase Two: Pictures!
 
 ### Objectives
 1. NPR Visuals pictures desk (photo and illustrations) for story completion rate and reported as slackbot notifications
