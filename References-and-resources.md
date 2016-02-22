@@ -6,6 +6,6 @@ Reverse chronological list of links to references and resources about metrics, j
 * Topline issues found in 2-year research: [Solving journalism’s hidden problem: Terrible analytics](http://www.brookings.edu/research/papers/2016/02/19-journalism-terrible-analytics-rosenstiel?rssid=LatestFromBrookings)
 
 
-Terrible analytics - PDF](http://www.brookings.edu/~/media/research/files/papers/2016/02/19-media-analytics-rosenstiel/solving-journalisms-hidden-problem.pdf)
-Explanation of approach to categorize and better understand journalism focused on making the right editorial choices: [Solving journalism’s hidden problem:
+[Solving journalism’s hidden problem: Terrible analytics - PDF](http://www.brookings.edu/~/media/research/files/papers/2016/02/19-media-analytics-rosenstiel/solving-journalisms-hidden-problem.pdf)
+Explanation of approach to categorize and better understand journalism focused on making the right editorial choices:
 
