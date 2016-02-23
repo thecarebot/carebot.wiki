@@ -1,5 +1,10 @@
 Reverse chronological list of links to references and resources about metrics, journalism and like topics.
 
+[Report: Editorial Analytics - How News Media Are Developing And Using Audience Data and Metrics](http://reutersinstitute.politics.ox.ac.uk/news/editorial-analytics-news-organisations-embracing-analytics-and-metrics-most-have-far-go)
+
+[The next step: Moving from generic analytics to editorial analytics](http://www.niemanlab.org/2016/02/the-next-step-moving-from-generic-analytics-to-editorial-analytics/)
+
+[Twitter Bot](https://xkcd.com/1646/) - xkcd on bots
 [From Chat Apps to Town Halls: Why More Newsrooms are Designing Journalism for Conversation](https://medium.com/the-local-news-lab/from-chat-apps-to-town-halls-why-more-newsrooms-are-designing-journalism-for-conversation-c9ddf384f070#.1qejmh2jq) — Change in storytelling dynamics
 
 [How to Track Engaged Time in Google Analytics](https://medium.com/google-analytics/how-to-track-engaged-time-in-google-analytics-84d9981920da#.1zxv5zg8o) — Implementation instructions
