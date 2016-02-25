@@ -1,3 +1,17 @@
+# Variation 1.1.1
+2/25
+
+* First message contains link, all others do NOT.
+* What to include in first message ([customize attachment](https://api.slack.com/docs/attachments
+) in Slack unfurling )
+pretext: 'I just started tracking:'
+title + title_link: npr story headline/title with npr story url
+text: 'Published' + npr story published date + 'at' npr story published time
+
+Note: In Slack, large images will be resized to a maximum width of 400px or a maximum height of 500px, while still maintaining the original aspect ratio. This happens automatically with Slack unfurling of links (fetching the first available image).
+
+![Carebot Slack messaging UI 1.1.1](https://www.dropbox.com/s/zefout1y7jufors/carebot-slack-1.1.1.png?dl=1)
+
 # Version 1.0
 
 ![Carebot Slack messaging UI 1.0](https://www.dropbox.com/s/s3nqtge6yttcv1m/carebot-slack-1.0.png?dl=1)
