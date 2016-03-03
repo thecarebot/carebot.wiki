@@ -26,5 +26,6 @@
 *** 
 
 ### Questions
-1. What should the scope of next phase be? (story scope, metrics, teams)
-2. What do we want to have done by April 30th?
+1. Scroll depth reporting to NPR or Viz GA property?
+2. What should the scope of next phase be? (story scope, metrics, teams)
+3. What do we want to have done by April 30th?
