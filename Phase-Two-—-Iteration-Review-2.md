@@ -6,6 +6,7 @@
 * Implemented Carebot on #graphics
 * Added Carebot interaction to retrieve story/graphic metric on request
 * Developed tracking of story completion metric
+* Added histograms!
 * Established Carebot identity
 * Published blog post introducing Carebot
 
