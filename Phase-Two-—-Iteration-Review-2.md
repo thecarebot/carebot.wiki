@@ -4,18 +4,22 @@
 
 ## What We Accomplished
 * Implemented Carebot on #graphics
-* Added carebot interaction to retrieve story/graphic metric on request
+* Added Carebot interaction to retrieve story/graphic metric on request
 * Developed tracking of story completion metric
 * Established Carebot identity
+* Published blog post introducing Carebot
 
 ## Today's Plan
-1. Walk through research highlights (Livia)
-2. Walk through tracker + Carebot in action (Matt)
+1. Walk through tracker + Carebot in action (Matt)
+2. Walk through research highlights (Livia)
 3. Discuss NICAR
-4. Revisit when this Phase ends (due to NICAR next week) and when to have next iteration review
+4. Revisit when this phase ends (due to NICAR next week) and when to have next iteration review
 
 ### Notes
 * 
+* 
+* NICAR
+* Phase
 
 ## Next Iteration (???)
 
