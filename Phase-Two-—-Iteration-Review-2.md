@@ -1,6 +1,6 @@
     Phase Two — Iteration Review 2
     March 3, 2016
-    Livia, Matt, Brian, 
+    Livia, Matt, Brian, David, Dan, Stephen
 
 ## What We Accomplished
 * Implemented Carebot on #graphics
