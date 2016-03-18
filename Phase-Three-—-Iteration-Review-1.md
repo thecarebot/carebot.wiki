@@ -22,6 +22,11 @@
    * [ ] do it -- document the process of creating a tracker
    * [ ] do it -- bring a newsroom person to implement Carebot in their setting + b
 * Discuss Phase Four
+   * [ ] refine the conversation UI; document lessons learned.
+   * [ ] finish metric: engaged completion rate (implement tracking, notification, documentation)
+   * [ ] add a new metric: ____
+   * [ ] add a new feature: email summary
+   * [ ] add new story scope: new desk?
 
 ### Notes
 * 
