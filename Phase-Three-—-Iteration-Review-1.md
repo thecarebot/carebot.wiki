@@ -1,0 +1,37 @@
+    Phase Three — Iteration Review 1
+    March 18, 2016
+    Livia, Matt, Brian
+
+## What We Accomplished
+* refactored Carebot, made if more modular/easier to work with.
+* started: [on-demand graphic + stories comparison histograms](https://github.com/thecarebot/carebot/issues/154)
+* started: [on-demand story tracking from slack](https://github.com/thecarebot/carebot/issues/159)
+* started: [help slack command](https://github.com/thecarebot/carebot/issues/158)
+* Made buttons, gave away buttons ;)
+* Ran [fruitful metrics discussion](https://thecarebot.github.io/NICAR-metrics-for-journalism/) at NICAR
+* Connected with journalists interested in Carebot (interviews, etc)
+* Launched [Carebot blog](https://thecarebot.github.io/).
+* Published 3 posts.
+* Set up core documentation for metrics
+* Agreed on weekly iterations from now on
+
+## Today's Plan
+* Matt showcasing features
+* Discuss Code Convening
+* Discuss Phase Four
+
+### Notes
+* 
+
+## Next Iteration Review: 3/24
+* 
+* 
+* 
+* 
+
+*** 
+
+### Questions
+1. Scroll depth reporting to NPR or Viz GA property?
+2. What should the scope of next phase be? (story scope, metrics, teams)
+3. What do we want to have done by April 30th?
