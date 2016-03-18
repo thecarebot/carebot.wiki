@@ -18,7 +18,7 @@
 
 ## Today's Plan
 * Matt showcasing features
-* Discuss [Code Convening](https://docs.google.com/forms/d/1EoJ_imloJke4aIkt4zYzNBGbCagHO9q7W9T2yM_rIFc/viewform) - conflict with Knight Foundation event. See (calendar](https://docs.google.com/spreadsheets/d/10oSfifcwn-7jIZUUEWPrgSwQqyc_6aEeqypuznx7kSI/edit?usp=sharing).
+* Discuss [Code Convening](https://docs.google.com/forms/d/1EoJ_imloJke4aIkt4zYzNBGbCagHO9q7W9T2yM_rIFc/viewform) - conflict with Knight Foundation event. See [calendar](https://docs.google.com/spreadsheets/d/10oSfifcwn-7jIZUUEWPrgSwQqyc_6aEeqypuznx7kSI/edit?usp=sharing).
    * [ ] pass
    * [ ] do it -- document the process of creating a tracker
    * [ ] do it -- bring a newsroom person to implement Carebot in their setting + b
