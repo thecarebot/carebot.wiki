@@ -33,7 +33,7 @@
    * Let's do it! document + work with local newsroom on implementation.
    * Livia will reach out to Ryan + fill out form.
    * Texas Tribune ideal partner (know they are a python shop, have the chops, etc).
-   * See if Statesman has similar capacity/interest.
+   * See if Statesman, The Austin Chronicle have similar capacity/interest.
    * Matt can go to Austin.
 * Phase Four
    * Scroll depth data available; notifications
