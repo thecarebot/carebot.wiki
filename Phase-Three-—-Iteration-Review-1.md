@@ -36,7 +36,7 @@
 * 
 * 
 * 
-* 
+* Blog posts: technical/GA lessons, others as time allows
 
 *** 
 
