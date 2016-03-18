@@ -17,7 +17,10 @@
 
 ## Today's Plan
 * Matt showcasing features
-* Discuss Code Convening
+* Discuss [Code Convening](https://docs.google.com/forms/d/1EoJ_imloJke4aIkt4zYzNBGbCagHO9q7W9T2yM_rIFc/viewform)
+   * a) [ ] pass
+   * b) [ ] do it -- document the process of creating a tracker
+   * c) [ ] do it -- bring a newsroom person to implement Carebot in their setting + b
 * Discuss Phase Four
 
 ### Notes
