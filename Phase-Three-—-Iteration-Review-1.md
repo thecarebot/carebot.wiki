@@ -4,6 +4,7 @@
 
 ## What We Accomplished
 * refactored Carebot, made if more modular/easier to work with.
+* page depth tracker delivered to Aly for implementation.
 * completed v1 of [on-demand graphic + stories comparison histograms](https://github.com/thecarebot/carebot/issues/154)
 * completed v1 of [on-demand story tracking from slack](https://github.com/thecarebot/carebot/issues/159)
 * started: [help slack command](https://github.com/thecarebot/carebot/issues/158)
