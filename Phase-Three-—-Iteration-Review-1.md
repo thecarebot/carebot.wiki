@@ -10,9 +10,9 @@
 * Made buttons, gave away buttons ;)
 * Ran [fruitful metrics discussion](https://thecarebot.github.io/NICAR-metrics-for-journalism/) at NICAR.
 * Connected with journalists interested in Carebot (interviews, etc).
-* Launched [Carebot blog](https://thecarebot.github.io/).
-* Published 3 posts.
+* Launched [Carebot blog](https://thecarebot.github.io/); published 3 posts.
 * Set up core documentation for [metrics](https://thecarebot.github.io/metrics).
+* Cleaned up design files, [made them public](https://github.com/thecarebot/thecarebot.github.io/tree/master/carebot-ui). Design work now with change log :+1: 
 * Agreed on weekly iterations from now on.
 
 ## Today's Plan
