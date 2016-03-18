@@ -23,6 +23,15 @@
    * [ ] do it -- document the process of creating a tracker
    * [ ] do it -- bring a newsroom person to implement Carebot in their setting + b
 * Discuss Phase Four
+   * Scroll depth data available; notifications
+   * revised comparison charts
+   * add zero-nine bucket 
+   * dogfooding on Carebot blog (pull out of pym rig, work standalone in blog page)
+      * figure out if separate GA account works or not
+      * figure out how to separate from graphics rig
+      * figure out if we need a separate carebot integration on slack
+   * Move on from Google Charts; consider alternatives (PyCharts, etc) 
+* Beyond Phase Four:
    * [ ] refine the conversation UI; document lessons learned.
    * [ ] finish metric: engaged completion rate (implement tracking, notification, documentation)
    * [ ] add a new metric: ____
