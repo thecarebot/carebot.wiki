@@ -4,8 +4,8 @@
 
 ## What We Accomplished
 * refactored Carebot, made if more modular/easier to work with.
-* started: [on-demand graphic + stories comparison histograms](https://github.com/thecarebot/carebot/issues/154)
-* started: [on-demand story tracking from slack](https://github.com/thecarebot/carebot/issues/159)
+* completed v1 of [on-demand graphic + stories comparison histograms](https://github.com/thecarebot/carebot/issues/154)
+* completed v1 of [on-demand story tracking from slack](https://github.com/thecarebot/carebot/issues/159)
 * started: [help slack command](https://github.com/thecarebot/carebot/issues/158)
 * Made buttons, gave away buttons ;)
 * Ran [fruitful metrics discussion](https://thecarebot.github.io/NICAR-metrics-for-journalism/) at NICAR.
