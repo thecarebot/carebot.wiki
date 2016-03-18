@@ -8,12 +8,12 @@
 * started: [on-demand story tracking from slack](https://github.com/thecarebot/carebot/issues/159)
 * started: [help slack command](https://github.com/thecarebot/carebot/issues/158)
 * Made buttons, gave away buttons ;)
-* Ran [fruitful metrics discussion](https://thecarebot.github.io/NICAR-metrics-for-journalism/) at NICAR
-* Connected with journalists interested in Carebot (interviews, etc)
+* Ran [fruitful metrics discussion](https://thecarebot.github.io/NICAR-metrics-for-journalism/) at NICAR.
+* Connected with journalists interested in Carebot (interviews, etc).
 * Launched [Carebot blog](https://thecarebot.github.io/).
 * Published 3 posts.
-* Set up core documentation for metrics
-* Agreed on weekly iterations from now on
+* Set up core documentation for [metrics](https://thecarebot.github.io/metrics).
+* Agreed on weekly iterations from now on.
 
 ## Today's Plan
 * Matt showcasing features
