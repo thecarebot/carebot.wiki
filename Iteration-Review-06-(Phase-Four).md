@@ -26,10 +26,10 @@
 
 ## Next Iteration Review: 3/31
   * Implement scroll depth graphic
-  * Explore Google Chart alternative and making a decision
-  * TBD Code Convening prep tasks
-  * Review and clean up notification messages
-  * Review and clean up notification attachments (histograms)
+  * Explore [Google Chart alternative](https://github.com/thecarebot/carebot/issues/191) and making a decision
+  * TBD Code Convening [prep tasks](https://github.com/thecarebot/carebot/issues/192)
+  * Review and clean up [notification messages](https://github.com/thecarebot/carebot/issues/193)
+  * Review and clean up [notification attachments](https://github.com/thecarebot/carebot/issues/194) (histograms)
   * Define treatment of [comments metrics](https://github.com/thecarebot/carebot/issues/195)
   * Explore new metrics: Comments per pageview || Unique commenters per pageviews -- [commenter mix](https://github.com/thecarebot/carebot/issues/196) - disqs API task
   * Explore metrics: unreasonable for people to stop carrying about reach in [pageviews -- how can we unsuck it?](https://github.com/thecarebot/carebot/issues/197) how can we offer what they want but give them what they need? (potential comparison of like stories rather than overall ranking of all stories). requires story classification.
