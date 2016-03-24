@@ -24,7 +24,7 @@
   * [ ] Document individual measures and indicators
   * [ ] Blog post: measures x indicators
   * [ ] Blog post: insights to actions
-  * [ ] Blog post:
+  * [ ] Blog post: bot personality and tone
 
 ### Notes
 
