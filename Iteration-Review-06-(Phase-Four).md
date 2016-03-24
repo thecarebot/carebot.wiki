@@ -25,6 +25,7 @@
   * [ ] Blog post: measures x indicators
   * [ ] Blog post: insights to actions
   * [ ] Blog post: bot personality and tone
+  * [ ] Carebot styleguide
 
 ### Notes
 
