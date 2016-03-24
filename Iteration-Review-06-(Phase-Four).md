@@ -7,6 +7,7 @@
 * Implemented page depth tracker in graphics rig
 * Started scroll-depth histograms
 * Included zero-nine bucket in visibility tracker
+* Refactored carebot to handle multiple teams with multiple story sources
 * Explored visualization for scroll depth distribution
 * Planned and submitted docs for code convening
 * Talked about Carebot in the OpenNews community call
