@@ -5,6 +5,7 @@
 ## What We Accomplished
 * Implemented tracker on Carebot blog
 * Implemented page depth tracker in graphics rig
+* Started scroll-depth histograms
 * Included zero-nine bucket in visibility tracker
 * Explored visualization for scroll depth distribution
 * Planned and submitted docs for code convening
