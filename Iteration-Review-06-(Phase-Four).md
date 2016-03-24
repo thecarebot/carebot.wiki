@@ -28,6 +28,8 @@
   * [ ] Explore metrics: unreasonable for people to stop carrying about reach in pageviews -- how can we unsuck it? how can we offer what they want but give them what they need? (potential comparison of like stories rather than overall ranking of all stories). requires story classification.
   * [ ] >> highest priority: Clarifying definition of Engaged completion rate: "came in front door" = they started reading = one full screen height. OR scroll past the headline. -- as long as we don't use % height because that's highly variable.
 
+* [ ] consider other Austin events along with code convening.
+
   * [ ] Document individual measures and indicators
   * [ ] Blog post: measures x indicators
   * [ ] Blog post: insights to actions
