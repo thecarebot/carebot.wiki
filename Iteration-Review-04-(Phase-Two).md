@@ -17,10 +17,36 @@
 4. Revisit when this phase ends (due to NICAR next week) and when to have next iteration review
 
 ### Notes
-* 
-* 
+* story completion metrics
+* use mean, not median
+* Dan: events to analytics - how many typically?
+  * 1 every 10 secs up to a minute, then every min, then every 5 min
+  * "impossible to scale"
+* Request: # of events per use
+* What are you measuring?
+  * graphic visibility
+  * "stories with graphics do well in other metrics, but is it because of graphic?"
+  * scroll depth
+  * "did people reach the end of the story?"
+  * Dan: implemented mid jan, on story text div
+  * ? What buckets make sense? 25/50/75/100?
+  * Matt: when does it trigger?
+  * buckets more interesting for mobile
+* engaged completion rate
+  * remove bounces
+  * i.e.: people who start scrolling and finish
+  * fire every time time user scrolls
+     * on trigger of first scroll
+* Identify stories to categorize (word count) - long, short, etc
 * NICAR
-* Phase
+   * how people classify stories
+   * Dan: highlights in medium - what was the hook that got people to share
+   * Dan: distro of story among other stories
+   * Brian: histo of where all stories land plus where this one lands
+   * How we communicate and celebrate -- tracking wording
+   * Dan: can Carebot make recommendations for improvement? 
+
+
 
 ## Next Iteration (???)
 
