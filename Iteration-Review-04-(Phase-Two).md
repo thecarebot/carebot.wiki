@@ -45,10 +45,11 @@
    * Brian: histo of where all stories land plus where this one lands
    * How we communicate and celebrate -- tracking wording
    * Dan: can Carebot make recommendations for improvement? 
+     * Stephen: predictive model with types of charts
+     * need more metadata to understand graphic
 
-
-
-## Next Iteration (???)
+## Next Iteration
+* we'll reconvene after NICAR and scope our next phase.
 
 *** 
 
