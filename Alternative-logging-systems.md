@@ -3,8 +3,8 @@ We currently use GA. This works great -- we pay them money, they deliver a robus
 There are some limitations that are visible on the horizon: 
 * Limits on the # of events we can track with our premium account
 * Max 500 events tracked per session. Our most engaged users may hit this at some point, especially if we track a lot of metrics. 
-* Some lack of flexibility in what we can track. We cannot easily track several metrics in one event and still get histograms out. 
-* It's hard to add custom dimensions 
+* Some lack of flexibility in what we can track. We cannot easily track several metrics in one event and still get detailed data out (it gets averaged). 
+* It's hard to add custom dimensions. There's also a limit on how many can be added.
 
 One solution would be to run a self-hosted analytics pipeline. This is not recommended at this point (complexity, fragility, maintenance burden). There are at least two options:
 
