@@ -14,7 +14,7 @@
 * Code Convening plans
 * Discuss scope for next week
 
-## Next Iteration Review: 3/31
+## Next Iteration Review: 
 * Code Convening prep tasks
 * Review and clean up [notification messages](https://github.com/thecarebot/carebot/issues/193)
 * Review and clean up [notification attachments](https://github.com/thecarebot/carebot/issues/194) (histograms)
