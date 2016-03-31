@@ -20,7 +20,7 @@
   * Confirmed for April 18-19 in Austin
   * Carebot is one of 10 projects
   * Texas Tribune very enthusiastic; discussing who they want to send
-  * Asked Ryan what kind of prep we need; waiting response
+  * Ryan suggested we work back from the goals of a) assisting Trib to implement b) document the process and identify any tasks we'll need to have prepared, such as pre-defining the structure of the documentation we think will be necessary and how we want to break down the work during the two days.
 
 ## Next Iteration Review: 
 * Code Convening prep tasks (TBD)
