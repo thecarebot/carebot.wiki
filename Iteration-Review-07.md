@@ -3,12 +3,12 @@
     Livia, Matt, Brian
 
 ## What We Accomplished
-* Implemented scroll depth graphic
+* Linger charts are now coming from matplotlib + s3
 * Explored [Google Chart alternative](https://github.com/thecarebot/carebot/issues/191)
+* Implemented scroll depth graphic; working on screenshot
 * Started [Code Convening prep](https://github.com/thecarebot/carebot/issues/192)
 * Started to [explore how to unsuck pageviews](https://github.com/thecarebot/carebot/issues/197)
-* Connected with Coral Project people about comment metrics
-* Very little progress on this week's scope from Livia due to disruptions :/
+* Livia made limited progress on this week's scope due to disruptions :/
 
 ## Today's Plan
 * Matt's feature showcase
@@ -23,6 +23,7 @@
   * Ryan suggested we work back from the goals of a) assisting Trib to implement b) document the process and identify any tasks we'll need to have prepared, such as pre-defining the structure of the documentation we think will be necessary and how we want to break down the work during the two days.
 
 ## Next Iteration Review: 
+* Connected with Coral Project people about comment metrics
 * Code Convening prep tasks (TBD)
 * Review and clean up [notification messages](https://github.com/thecarebot/carebot/issues/193)
 * Review and clean up [notification attachments](https://github.com/thecarebot/carebot/issues/194) (histograms)
