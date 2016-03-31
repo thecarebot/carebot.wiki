@@ -8,6 +8,7 @@
 * Implemented scroll depth graphic; working on screenshot
 * Started [Code Convening prep](https://github.com/thecarebot/carebot/issues/192)
 * Started to [explore how to unsuck pageviews](https://github.com/thecarebot/carebot/issues/197)
+* [PR from outside NPR](https://github.com/thecarebot/carebot/wiki/Alternative-event-tracking-systems)! 
 * Did some basic research on [alternatives to GA for logging and analysis](https://github.com/thecarebot/carebot/wiki/Alternative-event-tracking-systems)
 * Livia made limited progress on this week's scope due to disruptions :/
 
@@ -28,7 +29,15 @@
 * Code Convening prep tasks (TBD)
 * Review and clean up [notification messages](https://github.com/thecarebot/carebot/issues/193)
 * Review and clean up [notification attachments](https://github.com/thecarebot/carebot/issues/194) (histograms)
-
+* Matt's schedule draft: 
+  * Mon AM: Deploy screenshot app
+  * PM draft blog post; Austin TX logistics; plan out ideas to do quick tests; talk with graphics users 
+  * Tues AM: Test out improvements 
+  * Tues PM: Talk to users! Discuss Austin. Demo improvements. 
+  * Weds AM: Deploy tracker via dedicated S3 rather than on every graphic
+  * Weds PM: _____
+  * Thurs AM: _____
+  * Thurs PM: Cleanup
 *** 
 
 ### Questions
