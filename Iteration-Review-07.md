@@ -8,6 +8,7 @@
 * Implemented scroll depth graphic; working on screenshot
 * Started [Code Convening prep](https://github.com/thecarebot/carebot/issues/192)
 * Started to [explore how to unsuck pageviews](https://github.com/thecarebot/carebot/issues/197)
+* Did some basic research on [alternatives to GA for logging and analysis](https://github.com/thecarebot/carebot/wiki/Alternative-event-tracking-systems)
 * Livia made limited progress on this week's scope due to disruptions :/
 
 ## Today's Plan
