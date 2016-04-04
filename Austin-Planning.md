@@ -1,4 +1,4 @@
-# Prework questions for partner(s):
+## Prework questions for partner(s)
 
 - What are you already collecting?
 - What information is meaningful to your team?
@@ -8,14 +8,14 @@
     - Do you use or other cloud hosting?
     - How much ability do you have to work with your CMS?
 
-# Draft plan:
+## Draft plan
 
-## Pre:
+### Pre
 
 - Know what additional metrics (if any) the team wants to track
 - Have all needed access to servers, CMS, analytics, etc.
 
-## Monday:
+### Monday
 
 - Write tracker(s) if needed
 - Deploy trackers to live site
@@ -24,7 +24,7 @@
 - Understand what changes and customizations to bot are needed
 - Improve documentation and code as needed
 
-## Tuesday:
+### Tuesday
 
 - Customize bot work if needed
 - Finish scraper if needed
