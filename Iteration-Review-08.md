@@ -2,18 +2,16 @@
     April 8, 2016
     Livia, Matt, Brian, David, Dan, Stephen
 
+## Today's Plan
+* Matt's feature showcase
+* Analytics questions (see end of doc)
+
 ## What We Accomplished
 * Identified and addressed data quality problem
 * Created reference spreadsheet with stories and metrics to date
 * Restructured metrics docs (in progress)
-* Defined partner and next steps for code convening
+* Defined partner & next steps for code convening
 * Interviewed by Nieman Lab about Carebot
-
-## Today's Plan
-* Matt's feature showcase
-* Analytics questions (see end of doc)
-* Code Convening update
-* Discuss scope for next week
 
 ## Notes
 * 
