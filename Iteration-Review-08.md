@@ -1,6 +1,6 @@
     Iteration Review
     April 8, 2016
-    Livia, Matt, Brian, David, Dan, Stephen
+    Livia, Matt, Brian, David
 
 ## Today's Plan
 * Matt's feature showcase
