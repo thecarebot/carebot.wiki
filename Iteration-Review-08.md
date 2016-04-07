@@ -34,3 +34,6 @@
   * just implemented universal analytics in Dec. Waiting to build up some data before diving in. Logged in users about 1%. Commenting is the single benefit for commenting.
 3. Are there specific conversion funnels for .org that you monitor regularly? What are they?
   * Few. Future: Newsletters. Audio plays (new with new player). Donations less so.
+4. New direction
+  * How we present existing metrics in fairer ways. Dan mentions blog post considering Saber/baseball-like approach. Has started to use "completed the article" starting to get used a bit more (but there are problems with the how it's tracked, i.e.: if there is a list, it's not included). 
+  * Dan likes presenting pageviews with mean of stories or "doing better than 90% of stories", etc. Unable to do it at the topical level due to the tagging problem highlighted above.
