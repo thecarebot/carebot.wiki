@@ -19,6 +19,7 @@
 ## Next Iteration Review: 4/14
 * Code Convening Prep Tasks (TBD)
 * Place tracker in a stable central location on s3 like `carebot-tracker-0.x.js`?
+* Continue and complete [all items started](https://github.com/thecarebot/carebot/wiki/Iteration-Review-06-(Phase-Four))
 
 *** 
 
