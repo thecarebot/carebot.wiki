@@ -33,3 +33,4 @@
 2. Is there anything interesting about the behavior of users who are logged into the site?
   * just implemented universal analytics in Dec. Waiting to build up some data before diving in. Logged in users about 1%. Commenting is the single benefit for commenting.
 3. Are there specific conversion funnels for .org that you monitor regularly? What are they?
+  * Few. Future: Newsletters. Audio plays (new with new player). Donations less so.
