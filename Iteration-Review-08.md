@@ -36,4 +36,5 @@
   * Few. Future: Newsletters. Audio plays (new with new player). Donations less so.
 4. New direction
   * How we present existing metrics in fairer ways. Dan mentions blog post considering Saber/baseball-like approach. Has started to use "completed the article" starting to get used a bit more (but there are problems with the how it's tracked, i.e.: if there is a list, it's not included). 
-  * Dan likes presenting pageviews with mean of stories or "doing better than 90% of stories", etc. Unable to do it at the topical level due to the tagging problem highlighted above.
+  * Dan likes presenting pageviews with mean of stories or "doing better than 90% of stories", etc. Unable to do it at the topical level due to the tagging problem highlighted above. answer the "where am I" in the curve. heavy-weight versus light-weight version of status.
+  * Dan: indicate whether or not it was promoted on FB/HP.
