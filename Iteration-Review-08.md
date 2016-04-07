@@ -14,11 +14,14 @@
 * Interviewed by Nieman Lab about Carebot
 
 ## Notes
-* 
+
+* other known issue: graphic fires well, but analytics doesn't yet, hard for 0-10 bucket (maybe make a queue)
+* Place tracker in a stable central location on s3 like `carebot-tracker-0.x.js` - make it robust and future-proof
+* automated testing (tomorrow all day) - david suggests checking out Jasmin and Karma (used in Elections app)
 
 ## Next Iteration Review: 4/14
 * Code Convening Prep Tasks (TBD)
-* Place tracker in a stable central location on s3 like `carebot-tracker-0.x.js`?
+* Place tracker in a stable central location on s3 like `carebot-tracker-0.x.js`
 * Continue and complete [all items started](https://github.com/thecarebot/carebot/wiki/Iteration-Review-06-(Phase-Four))
 
 *** 
@@ -26,5 +29,7 @@
 ### Questions
 1. Is there work NPR analytics has done understanding audience behaviors that we should know about?
 (for example, any analysis that speaks to audience interest in certain topics or formats)
+  * tagging by desks varies greatly.
 2. Is there anything interesting about the behavior of users who are logged into the site?
+  * just implemented universal analytics in Dec. Waiting to build up some data before diving in. Logged in users about 1%. Commenting is the single benefit for commenting.
 3. Are there specific conversion funnels for .org that you monitor regularly? What are they?
