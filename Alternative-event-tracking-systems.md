@@ -14,4 +14,6 @@ One solution would be to run a self-hosted analytics pipeline. This is not recom
 
 1. Set up a tracking pixel on a CloudFront distribution. This provides fast, cheap global distribution at scale. 
 2. Log all requests, especially including GET parameters to an S3 bucket using CloudFront's built-in logging tools. 
-3. Ingest these logs using a service like [Logstash](https://www.elastic.co/products/logstash) into Elasticsearch, which can do both analysis and aggregation. Or, instead, use hadoop/pig for processing (less on demand) 
+3. Ingest these logs using a service like [Logstash](https://www.elastic.co/products/logstash) into Elasticsearch, which can do both analysis and aggregation. Or, instead, use a small AWS Lambda function to parse the logs. 
+
+[Snowplow Analytics](http://snowplowanalytics.com/) has a full suite of open-source tools that follow this model. Setting up all of them might be a good eventual goal. The full stack may be too heavyweight for the current NPR needs. 
